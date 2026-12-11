@@ -36,6 +36,7 @@ Organizing data in a convenient way is the hardest challenge I've encountered.
   |  2024    | 2026-11 | [Lua code melder (lcm)][lcm]                       | Aggregates `*.lua` files in directory tree into one.                        | `source-tool` `encoder`                                  |
   |  2026-01 | 2026-09 | [BinToImg][BinToImg]                               | Converts any file to image.                                                 | `exploration-tool` `image` `codec`                       |
   |  2026-07 | 2026-11 | [Lua code callgraph][LuaCallgraph]                 | Creates execution graphs from any Lua code.                                 | `source-tool` `exploration-tool` `lua` `codec`           |
+  |  2026-12 | 2026-12 | [Graphviz formatter][gf]                           | Graphviz reformatter. Parser/compiler, no regexp trickery.                  | `source-tool` `codec` `graphviz`                         |
 
   In stasis
 
@@ -142,6 +143,7 @@ Organizing data in a convenient way is the hardest challenge I've encountered.
 [autoldoc]:             https://github.com/martin-eden/autoldoc
 [lua_table_serializer]: https://github.com/martin-eden/lua_table_serializer
 [LuaCallgraph]:         https://github.com/martin-eden/Lua-Callgraph
+[gf]:                   https://github.com/martin-eden/graphviz_formatter
 [FilesTreeCodec]:       https://github.com/martin-eden/Lua-FilesTreeCodec
 
 [Fork-Edsy]: https://github.com/martin-eden/Html-fork-Edsy
