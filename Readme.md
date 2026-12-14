@@ -56,10 +56,11 @@ Organizing data in a convenient way is the hardest challenge I've encountered.
 
 * JavaScript/Lua
 
-  | Created  | Updated | Name                                    | Description                                            | Tags                               |
-  |:--------:|:--------|:---------------------------------------:|:-------------------------------------------------------|:----------------------------------:|
-  |  2026-11 | 2026-11 | [Edsy's fork][Fork-Edsy]                | Forked JavaScript tool, removed features I don't use.  | `debloating` `fork` `js`           |
-  |  2026-11 | 2026-11 | [Online Lua code formatter][web-lcf]    | Test/demo of Lua code formatter running in browser.    | `source-tool` `demo` `lua` `js`    |
+  | Created  | Updated | Name                                 | Description                                                 | Tags                                  |
+  |:--------:|:--------|:------------------------------------:|:-------------------------------------------------------------|:------------------------------------:|
+  |  2026-11 | 2026-11 | [Edsy's fork][Fork-Edsy]             | Forked JavaScript tool, removed features I don't use.        | `debloating` `fork` `js`             |
+  |  2026-11 | 2026-11 | [Online Lua code formatter][web-lcf] | Test/demo of Lua code formatter running in browser.          | `source-tool` `demo` `lua` `js`      |
+  |  2026-12 | 2026-12 | [Online Graphviz formatter][web-gf]  | Test/demo of Graphviz (graph files) formatter in browser.    | `source-tool` `demo` `graphviz` `js` |
 
 * C/Lua
 
@@ -149,6 +150,7 @@ Organizing data in a convenient way is the hardest challenge I've encountered.
 
 [Fork-Edsy]: https://github.com/martin-eden/Html-fork-Edsy
 [web-lcf]:   https://martin-eden.github.io/html-lua_code_formatter/
+[web-gf]:    https://github.com/martin-eden/web-graphviz_formatter
 
 [fork-tekui]: https://github.com/martin-eden/c-fork-tekui
 
